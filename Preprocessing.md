@@ -13,7 +13,7 @@ Notes (not chords) are taken from the MIDI file and are tokenized with miditok's
 **Miditok Augmented:**
 Exact same tokenization as normal miditok, but transposes each song into multiple keys. This allows you to increase the size of your dataset. I included this because the Nottingham dataset is small and I had to deal with a lot of overfitting.
 
-**Measure Dataset**
+**Measure Dataset:**
 Each measure is represented by all of the notes that it contains. This allows discriminators to be trained to predict a list of notes that are likely to appear in the next measure.
 
 ## How to use
