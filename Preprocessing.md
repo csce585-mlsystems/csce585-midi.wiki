@@ -41,7 +41,9 @@ There's also a bash script to run all three of these. **Don't use the --dataset 
 
 ## Augmentation
 I got rid of miditok_augmented because it didn't make much sense in hindsight. I exchanged it for a script called **augment_dataset.py**
-The purpose of this file is to make it easy to quickly increase the size of whatever dataset you're working with. Essentially, you can imagine that if you have two songs in your dataset, this file will take each file, turn it into tokens, then transpose all of the notes up or down to a different key, saving each transposition as a new sequence. If you had two songs and transposed them each +1 and +2, you would basically have the two originals + each transposition for each song (2 transpositions * 2 songs) = 2 + 4 = (6 total sequences).
+The purpose of this file is to make it easy to quickly increase the size of whatever dataset you're working with. Essentially, you can imagine that if you have two songs in your dataset, this file will take each file, turn it into tokens, then transpose all of the notes up or down to a different key, saving each transposition as a new sequence. 
+
+If you had two songs and transposed them each +1 and +2, you would basically have the two originals + each transposition for each song (2 transpositions * 2 songs) = 2 + 4 = (6 total sequences).
 
 **You will use your output directory in the future for things like:**
 ```
