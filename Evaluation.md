@@ -5,7 +5,7 @@
 - average polyphony
 - number of notes
 
-## Description
+## Logging
 The following are stored for each MIDI file that gets created
 
 in /logs/{dataset_name}/midi/output_midis.csv
