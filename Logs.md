@@ -1,0 +1,3 @@
+## logs/generators
+
+## logs/discriminators
