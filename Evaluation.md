@@ -8,7 +8,7 @@
 ## Logging
 The following are stored for each MIDI file that gets created
 
-in /logs/{dataset_name}/midi/output_midis.csv
+in **/logs/{dataset_name}/midi/output_midis.csv**
 - timestamp
 - output_file
 - strategy
@@ -18,7 +18,7 @@ in /logs/{dataset_name}/midi/output_midis.csv
 - p
 - model_path
 
-in /logs/{dataset_name}/midi/evaluation_log.csv
+in **/logs/{dataset_name}/midi/evaluation_log.csv**
 * output_file
 * num_notes
 * duration
