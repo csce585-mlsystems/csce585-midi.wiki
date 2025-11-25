@@ -11,3 +11,5 @@ rm -r data/aria/data/c*
 ```
 
 The files are stored in little subdirectories named things like 'aa', 'ad', 'as', etc. So this is an easy way to get rid of many files at once.
+
+**This is in reference to something I needed to do as detailed on [this](https://github.com/csce585-mlsystems/csce585-midi/wiki/Helpful-Utils#download_small_ariash) wiki page.**
