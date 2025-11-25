@@ -14,6 +14,7 @@
 - **--guidance_strength:** strength of guidance from the discriminator during generation (default 0.5)
 - **--context_measures:** number of measures used as context for the discriminator
 ### Seed Selection (optional)
+**View [this](https://github.com/csce585-mlsystems/csce585-midi/wiki/Seeds#seed-selection:~:text=Preprocessing-,Seeds,-Seed%20Control) for more information.**
 
 - **--seed_file:** path to the MIDI file you want to use as a seed (currently the file must be in the preprocessed data)
   - if I have time, I will change this where you can import any MIDI file you want and use it as a seed
@@ -22,3 +23,6 @@
 - **--pitch_preference:** desired pitch range (low, medium, high)
 - **--complexity:** number of unique pitches (simple, medium, complex)
 - **--seed_length:** length of seed (short, medium, long)
+
+## Description
+Generate MIDI files using your chosen model and generation methods. MIDI files are automatically evaluated and logged after being created so that you can easily collect and maintain data about model output.
