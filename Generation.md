@@ -14,5 +14,11 @@
 - **--guidance_strength:** strength of guidance from the discriminator during generation (default 0.5)
 - **--context_measures:** number of measures used as context for the discriminator
 ### Seed Selection (optional)
+
 - **--seed_file:** path to the MIDI file you want to use as a seed (currently the file must be in the preprocessed data)
   - if I have time, I will change this where you can import any MIDI file you want and use it as a seed
+- **--seed_style:** pick whether to use random seed, or smart seed selection (random, smart)
+  - pick a seed by different qualities, **which is different than using a seed_file!!!!!**
+- **--pitch_preference:** desired pitch range (low, medium, high)
+- **--complexity:** number of unique pitches (simple, medium, complex)
+- **--seed_length:** length of seed (short, medium, long)
