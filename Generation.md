@@ -1,0 +1,18 @@
+## Arguments
+- **--model_path:** path to trained model checkpoint
+- **--model_type:** architecture of the model (gru, lstm, etc.)
+- **--seq_length:** input sequence length (must match training)
+- **--generate_length:** how many tokens to generate
+### [Sampling args](https://www.ibm.com/docs/en/watsonx/saas?topic=prompts-model-parameters-prompting)
+- **--temperature:** sampling temperature
+- **--k:** top k value for top k sampling
+- **--p:** top p value for top p sampling
+- **--strategy:** sampling strategy (greedy, top_k, top_p, random)
+### Discriminator Guidance (Optional)
+- **--discriminator_path:** path to trained discriminator model
+- **--discriminator_type:** type of architecture of the discriminator being used
+- **--guidance_strength:** strength of guidance from the discriminator during generation (default 0.5)
+- **--context_measures:** number of measures used as context for the discriminator
+### Seed Selection (optional)
+- **--seed_file:** path to the MIDI file you want to use as a seed (currently the file must be in the preprocessed data)
+  - if I have time, I will change this where you can import any MIDI file you want and use it as a seed
