@@ -1,3 +1,7 @@
+**Quick note:**
+I've been trying to preprocess a large dataset with around 30,000 MIDI files, but preprocessing is taking a very long time. I've been using AWS EC2 with
+- Deep Learning Base AMI with Single CUDA (Amazon Linux 2023) 
+
 ## Preprocessing Options
 - Naive
 - Miditok (REMI)
