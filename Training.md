@@ -1,15 +1,17 @@
 ## Generator Training Arguments
 
-You can pick from the following to customize your generator model:
+**Make sure you've already preprocessed data!!!**
 
---**dataset**:
+### Arguments
 
-**naive** (default): Each note (or chord) in the dataset is represented by one token. This is the simplest tokenization method in this project.
+--**dataset**: the relative path to the preprocessed data you want to use. Here's an example of a quick training command that is useful for testing that everything is working:
 
-**miditok**: Uses Miditok [REMI](https://miditok.readthedocs.io/en/latest/tokenizations.html)
- tokens. Each note or chord is represented by multiple tokens (which describe the pitch, duration, location within the measure, etc.). This gives more context to the models.
+```
+python training/train_generator.py --dataset data/nottingham-dataset-master_miditok --model_type lstm --max
+_batches 10 --epochs 3
+```
 
-**miditok_augmented**: Takes the tokens created by miditok preprocessing, then transposes each song to multiple different keys. This is useful for small datasets like the Nottingham dataset. This greatly increases the size of the dataset and allows the model to learn the same song in multiple keys. This is intended to help the model learn to generalize more and to avoid overfitting.
+This should result in 3 very fast epochs and should output a model checkpoint. This makes it easy to plug in just about any MIDI dataset you want to use.
 
 --**model_type**:
 
