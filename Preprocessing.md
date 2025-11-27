@@ -1,3 +1,6 @@
+
+![training_diagram](https://github.com/user-attachments/assets/010d66c2-21bb-45df-8b7d-868af66da597)
+
 **Quick note:**
 I've been trying to preprocess a large dataset with around 30,000 MIDI files, but preprocessing is taking a very long time. I've been using AWS EC2 with Deep Learning Base AMI with Single CUDA (Amazon Linux 2023) .
 
