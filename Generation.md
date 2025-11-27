@@ -1,3 +1,7 @@
+
+<img width="2260" height="1036" alt="graphic of generation pipeline" src="https://github.com/user-attachments/assets/23ca0f90-9a89-4bfb-9f39-4347a320332f" />
+
+
 ## Arguments
 - **--model_path:** path to trained model checkpoint
 - **--model_type:** architecture of the model (gru, lstm, etc.)
