@@ -1,6 +1,9 @@
 ## Downloading Dependencies
 Please use:
 ```
+# if you don't already have uv installed:
+pip install uv
+
 uv sync
 ```
 to make sure you have all necessary dependencies.
