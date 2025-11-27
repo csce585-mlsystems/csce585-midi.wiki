@@ -44,6 +44,6 @@ in **logs/generators/{dataset_name}/models/models.csv**
 * loss_std
 * train_time_sec
 
-Training losses and training summaries are also saved in logs/generators/{dataset_name}/models as .npy and .txt files respectively.
+Training losses arrays and training summaries are also saved in logs/generators/{dataset_name}/models as .npy and .txt files respectively.
 
 ## logs/discriminators
