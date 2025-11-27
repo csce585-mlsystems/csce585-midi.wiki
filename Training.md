@@ -1,3 +1,5 @@
+![training_diagram](https://github.com/user-attachments/assets/d47c38f4-ba63-41df-9895-9c1a8b1a8e8c)
+
 ## Generator Training Arguments
 
 **Make sure you've already preprocessed data!!!**
