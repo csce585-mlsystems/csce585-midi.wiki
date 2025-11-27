@@ -7,7 +7,7 @@ I've been trying to preprocess a large dataset with around 30,000 MIDI files, bu
 - Measure Dataset
 
 **Naive:**
-Notes and chords are all assigned integers as IDs. No further information about the notes is turned into tokens (each file is represented as a bunch of notes in order without any information on duration or velocity).
+Notes and chords are all assigned integers as IDs. No further information about the notes is turned into tokens (each file is represented as a bunch of notes in order without any information on duration or velocity). I had to make some changes to speed up naive preprocessing because it was taking too long for larger datasets. Now, chords are turned into several single notes that take place after each other. An example is a G major chord becoming [B, D, G] (they get sorted to be in order alphabetically, which is just an inversion of the same chord).
 
 **Miditok:**
 Notes (not chords) are taken from the MIDI file and are tokenized with miditok's REMI (revamped MIDI tokenizer). Data about each note's duration, velocity, etc. are all tokenized. This means that each note requires multiple miditok tokens to be represented.
