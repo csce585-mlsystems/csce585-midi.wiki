@@ -11,7 +11,7 @@ You can use:
 ```
 to download the dataset, but have the script delete everything in the downloaded dataset except for 2 of the subdirectories. This is an easy way for testing that everything is working.
 
-> If you want to use a different dataset than aria or nottingham, refer to [this page](https://github.com/csce585-mlsystems/csce585-midi/wiki/Using-wget-to-retrieve-datasets-(Aria-dataset)).
+> If you want to use a different dataset than aria or nottingham, refer to [this page](https://github.com/csce585-mlsystems/csce585-midi/wiki/Using-Other-Datasets).
 
 ## midi_to_seed
 ```
