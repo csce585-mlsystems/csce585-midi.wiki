@@ -35,3 +35,5 @@ python -m pip uninstall torch torchvision torchaudio
 # I was using a GH200 Nvidia GPU, so I needed torch that works with CUDA 12.8
 python -m pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu128
 ```
+
+This has been a nightmare to deal with. Eventually, I'd like to have different list of dependencies for different platforms. Currently, though, the above steps are the easiest way to resolve this problem.
