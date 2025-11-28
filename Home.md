@@ -1,1 +1,1 @@
-Wiki to help users use this project.
+Wiki with a bunch of helpful info on how to use this project.
