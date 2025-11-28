@@ -1,7 +1,7 @@
 ## Generators
 
 ### Models
-The following files define the different model types you can create for generators:
+The following files define the different **model types** you can create for generators:
 - generator_gru.py
 - generator_lstm.py
 - generator_transformer.py
