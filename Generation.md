@@ -1,5 +1,6 @@
 
-<img alt="graphic of generation pipeline" src="https://github.com/user-attachments/assets/23ca0f90-9a89-4bfb-9f39-4347a320332f" />
+![dataset of midi files](https://github.com/user-attachments/assets/71409496-9f05-43b7-b721-fec0f125bab0)
+
 
 
 ## Arguments
