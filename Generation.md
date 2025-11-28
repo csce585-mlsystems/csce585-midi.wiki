@@ -6,7 +6,7 @@
 ```
 python generate.py --model_path <path to model checkpoint> --model_type <type> --dataset <path to preprocessed data dir>
 ```
-
+Refer to [this wiki page](https://github.com/csce585-mlsystems/csce585-midi/wiki/Models) for model types.
 
 ## Arguments
 - **--model_path:** path to trained model checkpoint **(required)**
