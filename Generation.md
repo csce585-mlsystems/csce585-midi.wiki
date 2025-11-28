@@ -2,10 +2,16 @@
 ![dataset of midi files](https://github.com/user-attachments/assets/71409496-9f05-43b7-b721-fec0f125bab0)
 
 
+## Example
+```
+python generate.py --model_path <path to model checkpoint> --model_type <type> --dataset <path to preprocessed data dir>
+```
+
 
 ## Arguments
-- **--model_path:** path to trained model checkpoint
-- **--model_type:** architecture of the model (gru, lstm, etc.)
+- **--model_path:** path to trained model checkpoint **(required)**
+- **--model_type:** architecture of the model (gru, lstm, etc.) **(strongly suggested)**
+- **--dataset:** path to the directory holding the preprocessed data **(required)**
 - **--seq_length:** input sequence length (must match training)
 - **--generate_length:** how many tokens to generate
 ### [Sampling args](https://www.ibm.com/docs/en/watsonx/saas?topic=prompts-model-parameters-prompting)
