@@ -28,8 +28,9 @@ Refer to [this wiki page](https://github.com/csce585-mlsystems/csce585-midi/wiki
 ### Seed Selection (optional)
 **View [this](https://github.com/csce585-mlsystems/csce585-midi/wiki/Seeds#seed-selection:~:text=Preprocessing-,Seeds,-Seed%20Control) for more information.**
 
-- **--seed_file:** path to the MIDI file you want to use as a seed (currently the file must be in the preprocessed data)
+- **--seed_file:** path to the MIDI file you want to use as a seed (the file must be in the preprocessed data)
   - if I have time, I will change this where you can import any MIDI file you want and use it as a seed
+- **--seed_midi_file:** **THIS IS THE PATH TO THE FILE YOU WANT TO USE AS A SEED!! USE THIS FOR MIDI FILES THAT WEREN'T IN THE DATASET!!**
 - **--seed_style:** pick whether to use random seed, or smart seed selection (random, smart)
   - pick a seed by different qualities, **which is different than using a seed_file!!!!!**
 - **--pitch_preference:** desired pitch range (low, medium, high)
