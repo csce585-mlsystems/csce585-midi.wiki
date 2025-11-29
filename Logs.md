@@ -47,3 +47,4 @@ in **logs/generators/{dataset_name}/models/models.csv**
 Training losses arrays and training summaries are also saved in logs/generators/{dataset_name}/models as .npy and .txt files respectively.
 
 ## logs/discriminators
+**train_summary.csv** holds training data for discriminator models.
