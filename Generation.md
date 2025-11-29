@@ -1,5 +1,6 @@
 
-![dataset of midi files](https://github.com/user-attachments/assets/71409496-9f05-43b7-b721-fec0f125bab0)
+![dataset of midi files (1)](https://github.com/user-attachments/assets/2b23d3e2-1f64-4272-80df-06557f38482c)
+
 
 
 ## Example
