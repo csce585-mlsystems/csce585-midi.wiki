@@ -59,6 +59,7 @@ Examples:
 # if you were in the csce585-midi directory:
 mkdir analysis
 python utils/analyze_logs.py --output_dir analysis
+```
 
 args:
 * **--output_dir:** output directory you want to use or create that will store the files created by this script **REQUIRED**
