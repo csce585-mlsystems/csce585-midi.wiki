@@ -35,7 +35,7 @@ Refer to [this wiki page](https://github.com/csce585-mlsystems/csce585-midi/wiki
 - **--pitch_preference:** desired pitch range (low, medium, high)
 - **--complexity:** number of unique pitches (simple, medium, complex)
 - **--seed_length:** length of seed (short, medium, long)
-- **--seed_midi_file:* path to the midi file you want to use as a seed (uses data_dir to tokenize the seed midi)
+- **--seed_midi_file:** path to the midi file you want to use as a seed (uses data_dir to tokenize the seed midi)
 
 ## Description
 Generate MIDI files using your chosen model and generation methods. MIDI files are automatically evaluated and logged after being created so that you can easily collect and maintain data about model output.
