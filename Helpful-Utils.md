@@ -14,6 +14,7 @@ to download the dataset, but have the script delete everything in the downloaded
 > If you want to use a different dataset than aria or nottingham, refer to [this page](https://github.com/csce585-mlsystems/csce585-midi/wiki/Using-Other-Datasets).
 
 ## midi_to_seed
+This util takes a MIDI file and a directory of preprocessed data. It then tokenizes the MIDI file with the vocab from the preprocessed directory. This is used in generation when the user provides the --seed_midi_file flag.
 ```
 python utils/midi_to_seed.py --midi <path to midi you want to use> --dataset <path to dataset you want to use>
 ```
