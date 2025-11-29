@@ -11,7 +11,7 @@ Refer to [this wiki page](https://github.com/csce585-mlsystems/csce585-midi/wiki
 ## Arguments
 - **--model_path:** path to trained model checkpoint **(required)**
 - **--model_type:** architecture of the model (gru, lstm, etc.) **(strongly suggested)**
-- **--dataset:** path to the directory holding the preprocessed data **(required)**
+- **--data_dir:** path to the directory holding the preprocessed data **(required)**
 - **--seq_length:** input sequence length (must match training)
 - **--generate_length:** how many tokens to generate
 ### [Sampling args](https://www.ibm.com/docs/en/watsonx/saas?topic=prompts-model-parameters-prompting)
@@ -34,6 +34,7 @@ Refer to [this wiki page](https://github.com/csce585-mlsystems/csce585-midi/wiki
 - **--pitch_preference:** desired pitch range (low, medium, high)
 - **--complexity:** number of unique pitches (simple, medium, complex)
 - **--seed_length:** length of seed (short, medium, long)
+- **--seed_midi_file:* path to the midi file you want to use as a seed (uses data_dir to tokenize the seed midi)
 
 ## Description
 Generate MIDI files using your chosen model and generation methods. MIDI files are automatically evaluated and logged after being created so that you can easily collect and maintain data about model output.
