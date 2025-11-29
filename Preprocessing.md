@@ -16,6 +16,8 @@ Notes and chords are all assigned integers as IDs. No further information about 
 
 - Had to switch to using [**symusic**](https://github.com/Yikai-Liao/symusic) instead of [music21](https://github.com/cuthbertLab/music21) for naive preprocessing. Music 21 was taking so long that it wasn't possible to use any large datasets.
 
+- Another big issue I had with naive tokens was my incorrect way of preprocessing. I was basically taking all notes from all songs and turning them into one long sequence of notes. Then from there, I was making sequences by having a sliding window over all the notes with a step of 1. This was likely causing the massive overfitting and poor music quality, as well as the absolutely insane number of batches during each epoch required for even small datasets. I've changed this to work by saving each song as a separate sequence (which is obvious in hindsight). Sampling methods can instead be called during training, allowing samples to be taken from songs via the same sliding window process.
+
 **Miditok:**
 Notes (not chords) are taken from the MIDI file and are tokenized with miditok's REMI (revamped MIDI tokenizer). Data about each note's duration, velocity, etc. are all tokenized. This means that each note requires multiple miditok tokens to be represented.
 
