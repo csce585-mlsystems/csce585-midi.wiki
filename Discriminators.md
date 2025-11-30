@@ -10,4 +10,8 @@ A seed is passed to the generator model. You can compare this to the prompt you 
 
 This function then extracts all of the notes out of the given sequence and creates a tensor to hand to the discriminator model. Tokens are then turned into raw MIDI pitches. For example, 42 = "C4" on the piano, so 44 = "D4". Discriminator models are trained with raw MIDI pitch numbers like this.
 
-Basically, we figure out all of the notes contained in each context measure, which would look something like [C4, E4, G5, E5...] (replace the note names with their respective MIDI pitches). All of these context measures are converted to a tensor and fed into the discriminator model. The discriminator then outputs a list of notes it thinks is likely to appear in the next measure. The function then boosts the logits (increases their likelyhood) corresponding to notes that appeared in the discriminator's output. 
+Basically, we figure out all of the notes contained in each context measure, which would look something like
+
+> [C4, E4, G5, E5...]
+
+(replace the note names with their respective MIDI pitches). All of these context measures are converted to a tensor and fed into the discriminator model. The discriminator then outputs a list of notes it thinks is likely to appear in the next measure. The function then boosts the logits (increases their likelyhood) corresponding to notes that appeared in the discriminator's output. 
