@@ -21,6 +21,8 @@ Refer to [this wiki page](https://github.com/csce585-mlsystems/csce585-midi/wiki
 - **--p:** top p value for top p sampling
 - **--strategy:** sampling strategy (greedy, top_k, top_p, random)
 ### Discriminator Guidance (Optional)
+**Please visit this [wiki page](https://github.com/csce585-mlsystems/csce585-midi/wiki/Discriminators) to see a high-level description of the discriminator's role in generation.
+
 - **--discriminator_path:** path to trained discriminator model
 - **--discriminator_type:** type of architecture of the discriminator being used
 - **--guidance_strength:** strength of guidance from the discriminator during generation (default 0.5)
