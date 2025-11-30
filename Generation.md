@@ -25,6 +25,7 @@ Refer to [this wiki page](https://github.com/csce585-mlsystems/csce585-midi/wiki
 - **--discriminator_type:** type of architecture of the discriminator being used
 - **--guidance_strength:** strength of guidance from the discriminator during generation (default 0.5)
 - **--context_measures:** number of measures used as context for the discriminator
+
 ### Seed Selection (optional)
 **View [this](https://github.com/csce585-mlsystems/csce585-midi/wiki/Seeds#seed-selection:~:text=Preprocessing-,Seeds,-Seed%20Control) for more information.**
 
