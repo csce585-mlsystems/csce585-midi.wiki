@@ -31,6 +31,9 @@ Refer to [this wiki page](https://github.com/csce585-mlsystems/csce585-midi/wiki
 ### Seed Selection (optional)
 **View [this](https://github.com/csce585-mlsystems/csce585-midi/wiki/Seeds#seed-selection:~:text=Preprocessing-,Seeds,-Seed%20Control) for more information.**
 
+![Seed File (1)](https://github.com/user-attachments/assets/fc2c685c-60f9-4798-befb-44b0c22b6d4a)
+
+
 - **--seed_file:** path to the MIDI file you want to use as a seed (the file must be in the preprocessed data)
   - if I have time, I will change this where you can import any MIDI file you want and use it as a seed
 - **--seed_midi_file:** **THIS IS THE PATH TO THE FILE YOU WANT TO USE AS A SEED!! USE THIS FOR MIDI FILES THAT WEREN'T IN THE DATASET!!**
