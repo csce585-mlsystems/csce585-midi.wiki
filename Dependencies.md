@@ -37,3 +37,11 @@ python -m pip install torch torchvision torchaudio --index-url https://download.
 ```
 
 This has been a nightmare to deal with. Eventually, I'd like to have different list of dependencies for different platforms. Currently, though, the above steps are the easiest way to resolve this problem.
+
+## Troubleshooting
+Please attempt using the following in the command line if you're having issues:
+```
+python -m <the command you want to use>
+```
+
+I had to do this on some machines to install uv and pytorch.
